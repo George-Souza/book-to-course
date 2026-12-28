@@ -1,0 +1,21 @@
+# Allowlist: ignore everything, then allow only the pipeline itself.
+# Books, extracted text and generated courses must never be committed.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/CLAUDE.md
+!/.claude/
+!/pipeline/
+!/Books/
+
+/Books/*
+!/Books/.gitkeep
+
+/.claude/*
+!/.claude/commands/
+
+/pipeline/.venv/
+__pycache__/
+*.pyc
+*.pdf

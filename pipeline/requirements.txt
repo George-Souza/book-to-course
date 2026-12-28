@@ -1,0 +1,16 @@
+coloredlogs==15.0.1
+flatbuffers==26.12.11
+humanfriendly==10.1
+mpmath==1.3.0
+networkx==3.4.2
+numpy==2.2.6
+onnxruntime==1.23.2
+packaging==26.4
+protobuf==7.37.1
+psutil==7.2.2
+pymupdf==1.28.2
+pymupdf-layout==1.28.2
+pymupdf4llm==1.28.2
+PyYAML==6.0.5
+sympy==1.14.0
+tabulate==0.10.0
